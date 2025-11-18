@@ -38,8 +38,8 @@ Pharmacist Login
 Check the emplogin table in the database.
 Example:
 
-Username: varshini
-Password: pass7
+Username: omkar
+Password: pass5
 
 About the Project
 Introduction
@@ -88,10 +88,9 @@ Track sales
 
 Generate reports
 
-Admin Login Page
-<img src="https://github.com/Varshini-E/Pharmacy-Management-System/blob/master/Screenshots/admin-login.png">
 Admin Dashboard
-<img src="https://github.com/Varshini-E/Pharmacy-Management-System/blob/master/Screenshots/admin-mainpage.png">
+<img src="https://github.com/Nexus2005/OMPHARMA-Pharmacy-Management-System/blob/main/Screenshots/Admin%20Dashboard.png">
+
 2. Pharmacist
 
 Capabilities:
@@ -104,10 +103,9 @@ Add new customers
 
 Make sales & record sale details
 
-Pharmacist Login Page
-<img src="https://github.com/Varshini-E/Pharmacy-Management-System/blob/master/Screenshots/pharmacist-login.png">
-Pharmacist Dashboard
-<img src="https://github.com/Varshini-E/Pharmacy-Management-System/blob/master/Screenshots/pharmacist-mainpage.png">
+Manage Employee
+<img src="https://github.com/Nexus2005/OMPHARMA-Pharmacy-Management-System/blob/main/Screenshots/Add%20Purchase%20Details.png">
+
 More Screenshots
 
 Explore all screenshots here:
@@ -149,12 +147,6 @@ Admin login information.
 
 EMPLOGIN
 
-Login details for pharmacists and managers.
-
-ER Diagram
-<img src="https://github.com/Varshini-E/Pharmacy-Management-System/blob/master/ER_Diagram.png">
-Relational Database Model
-<img src="https://github.com/Varshini-E/Pharmacy-Management-System/blob/master/RelationalModel.png">
 Additional Information
 
 Review triggers, procedures, and functions for deeper understanding.
